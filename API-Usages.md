@@ -1,5 +1,3 @@
-# APIs usage
-
 ## Query single product
 
 ### endpoint
