@@ -57,3 +57,5 @@
 * all together
 
   `/products?filter[category_in]=markup,tools&sort=-price,name&page[number]=2&page[size]=20`
+
+* More matchers please visit [ransack mathcers](https://github.com/activerecord-hackery/ransack#search-matchers)
